@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uploader for chanels</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1b1f24;
+      --muted: #59636e;
+      --border: #d8dee4;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --card: #161b22;
+        --text: #e6edf3;
+        --muted: #9198a1;
+        --border: #30363d;
+        --accent: #58a6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px;
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { margin: 0 0 12px; font-size: 1.9rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    ul { padding-left: 20px; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav>
+      <strong>Uploader for chanels</strong>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+
+    <h1>Uploader for chanels</h1>
+    <p>
+      <strong>Uploader for chanels</strong> is a private desktop automation tool built for managing
+      the owner's YouTube channels via the official YouTube Data API v3 and YouTube Analytics API.
+    </p>
+
+    <h2>What this tool does</h2>
+    <ul>
+      <li>Uploads video files, thumbnails, titles, descriptions, and metadata to authorized channels.</li>
+      <li>Schedules video publication times and organizes videos into playlists.</li>
+      <li>Reads channel performance metrics and video statuses for personal workflow tracking.</li>
+    </ul>
+
+    <h2>Access &amp; Data Handling</h2>
+    <p>
+      This application is intended strictly for personal use by the channel owner. It does not offer
+      public sign-up, does not collect data from third-party visitors, and stores OAuth credentials
+      exclusively on the owner's local computer.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      For questions about this application, contact:
+      <a href="mailto:i.am.norton33@gmail.com">i.am.norton33@gmail.com</a>
+    </p>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy</a> ·
+      <a href="./terms.html">Terms of Service</a> ·
+      <span class="muted">Last updated: December 24, 2026</span>
+    </footer>
+  </main>
+</body>
+</html>
